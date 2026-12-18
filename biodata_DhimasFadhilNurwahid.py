@@ -2,7 +2,7 @@ print("=======================================")
 print("Program Biodata Sederhana Dengan Python")
 print("=======================================")
 nama = "Dhimas Fadhil Nurwahid"
-hobi = "Main Game"
+hobi = "Coding & Ngopi"
 alamat = "Gombong"
 kota = "Kebumen"
 print("Nama Lengkap  :", nama)
